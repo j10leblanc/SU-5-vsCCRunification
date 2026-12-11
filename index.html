@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Gauge-coupling unification in Causal Capacity Relativity</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <style>
+  body{max-width:860px;margin:2rem auto;padding:0 1.2rem;font:16px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f1f1f}
+  img{max-width:100%}table{border-collapse:collapse;margin:1rem 0}td,th{border:1px solid #ddd;padding:.35rem .6rem}
+  th{background:#f6f6f6}code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px}h1,h2,h3,h4{line-height:1.25}
+  .math.display{overflow-x:auto}
+  </style>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"
+  type="text/javascript"></script>
+</head>
+<body>
+
+<h1
+id="gauge-coupling-unification-in-causal-capacity-relativity">Gauge-coupling
+unification in Causal Capacity Relativity</h1>
+<p><img src="ccr_vs_sm_unification.png"
+alt="SM vs CCR coupling running" /></p>
+<p>Both panels use <strong>identical</strong> Standard Model running.
+The only difference is the weight given to the hypercharge (one-axis)
+strength: <strong>5/3</strong> from the SU(5) embedding (left),
+<strong>2γ = 4/3</strong> from CCR (right). With 4/3, the three
+strengths meet at one point with no new particles. Reproduce the figure
+and every number below with <code>python3 ccr_unification.py</code>.</p>
+<p>Section references are to <em>CCR Thesis Draft 039</em>.</p>
+<hr />
+<h2 id="0-terms">0. Terms</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>α₁, α₂, α₃</strong></td>
+<td>Strengths of the one-axis (hypercharge, U(1)), two-axis (weak,
+SU(2)), and three-axis (strong, SU(3)) modes. αᵢ = gᵢ²/4π.</td>
+</tr>
+<tr class="even">
+<td><strong>α⁻¹ (inverse coupling)</strong></td>
+<td>1/α. Under running it moves along a straight line in ln E at one
+loop, so unification plots use it.</td>
+</tr>
+<tr class="odd">
+<td><strong>Running</strong></td>
+<td>How a strength changes with the energy E at which it is
+resolved.</td>
+</tr>
+<tr class="even">
+<td><strong>M_Z</strong></td>
+<td>Z-boson mass, 91.1876 GeV. The reference scale for the measured
+inputs.</td>
+</tr>
+<tr class="odd">
+<td><strong>MS-bar</strong></td>
+<td>The standard scheme for defining couplings at a scale. Every input
+below is in MS-bar.</td>
+</tr>
+<tr class="even">
+<td><strong>Normalization weight k</strong></td>
+<td>Abelian modes have no commutator to fix the size of their generator,
+so α₁ = k·α_Y has an undetermined k. SU(5) sets k = 5/3. CCR sets k = 2γ
+= 4/3.</td>
+</tr>
+<tr class="odd">
+<td><strong>γ</strong></td>
+<td>The holographic factor: the weight with which latent capacity
+appears in the visible four.</td>
+</tr>
+<tr class="even">
+<td><strong>Screening / anti-screening</strong></td>
+<td>A mode screens when its strength rises with E, and anti-screens when
+its strength falls with E.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="1-inputs-from-the-counting">1. Inputs from the counting</h2>
+<p><strong>Three modes</strong> (Ch. 4). The six latent degrees of
+freedom split 3 + 2 + 1 into three-axis, two-axis, and one-axis modes.
+There is no fourth block and no larger simple group.</p>
+<p><strong>Holographic factor</strong> (Ch. 5, eq. 5.1):</p>
+<p><span class="math display">\[
+\gamma = \frac{D_P}{D_\phi} = \frac{4}{6} = \frac{2}{3}
+\]</span></p>
+<p><strong>One-axis weight</strong> (§12.5, eq. 12.12). The one-axis
+mode writes a phase winding with two answers, −1 and +1, and each answer
+carries weight γ:</p>
+<p><span class="math display">\[
+k_{\text{CCR}} = 2\gamma = \frac{4}{3}, \qquad \alpha_1 \equiv
+2\gamma\,\alpha_Y
+\]</span></p>
+<p>The two-axis and three-axis modes are non-abelian. Their commutators
+fix their normalization, so no weight applies to them. The weight is a
+normalization, so it holds at every energy and does not change the
+measured angle at M_Z.</p>
+<hr />
+<h2 id="2-the-running-law">2. The running law</h2>
+<p>Each active carrier shifts a mode's inverse strength in proportion to
+ln E (§12.5, eqs. 12.8 and 12.10):</p>
+<p><span class="math display">\[
+\alpha_i^{-1}(E) = \alpha_i^{-1}(M_Z) +
+\frac{a_i}{2\pi}\,\ln\frac{E}{M_Z}
+\]</span></p>
+<p>With this sign convention, a_i &gt; 0 anti-screens and a_i &lt; 0
+screens.</p>
+<h3 id="21-weight-of-one-carrier-eq-127">2.1 Weight of one carrier (eq.
+12.7)</h3>
+<p>A carrier's levels about a field line sit at the centres of their
+intervals, n + ½. At second order, the discrete tower differs from the
+continuum by σ² − ⟨δ²⟩. The unforced offset δ is spread evenly across
+the interval at the entropy maximum, so ⟨δ²⟩ = 1/12. That gives:</p>
+<p><span class="math display">\[
+w = (-1)^n\left[\left(\frac{2J_n}{\hbar}\right)^2 - \frac{1}{3}\right]
+\]</span></p>
+<table>
+<thead>
+<tr class="header">
+<th>Carrier</th>
+<th>J</th>
+<th>Exclusive units n</th>
+<th>w</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Link carried at c (projector keeps only J = ±ℏ)</td>
+<td>ℏ</td>
+<td>even</td>
+<td>4 − 1/3 = <strong>11/3</strong></td>
+</tr>
+<tr class="even">
+<td>Exclusive unit (fermion)</td>
+<td>ℏ/2</td>
+<td>odd</td>
+<td>−(1 − 1/3) = <strong>−2/3</strong></td>
+</tr>
+<tr class="odd">
+<td>J = 0 state (scalar, massive-boson zero)</td>
+<td>0</td>
+<td>even</td>
+<td><strong>−1/3</strong></td>
+</tr>
+</tbody>
+</table>
+<p>If the projector also kept J = 0 for links, a link would enter with
+7/2 in place of 11/3.</p>
+<h3 id="22-coefficients">2.2 Coefficients</h3>
+<p>A mode's coefficient is the sum of w over its active carriers, each
+multiplied by its coupling to that mode.</p>
+<p><strong>Three-axis</strong> (eq. 12.10). Links compose through any of
+3 sectors, and each quark flavour enters once at −2/3:</p>
+<p><span class="math display">\[
+a_3 = 3\cdot\frac{11}{3} - \frac{2}{3}n_f = 11 - \frac{2}{3}n_f
+\quad\Rightarrow\quad a_3 = \tfrac{23}{3}\ (n_f = 5),\quad a_3 = 7\ (n_f
+= 6)
+\]</span></p>
+<p><strong>Two-axis</strong> (§12.5). The two-axis links contribute
+22/3. Three generations contribute −4: each generation has 4 doublets (3
+colours of quark plus 1 lepton) at (½)(2/3), which is 4/3 per
+generation. The four J = 0 states (the three zeros of W± and Z, plus the
+scalar) form a two-axis pair of weight ½ at −1/3:</p>
+<p><span class="math display">\[
+a_2 = \frac{22}{3} - 4 - \frac{1}{6} = \frac{19}{6}
+\]</span></p>
+<p><strong>One-axis, unweighted.</strong> The coefficient is derived two
+ways below, and they agree.</p>
+<p>The carriers are the same as for the two-axis mode, with the same
+weights from eq. 12.7:</p>
+<ul>
+<li><strong>Links contribute nothing.</strong> The one-axis mode is
+abelian: a link has no commutator, so it does not carry the charge it
+couples to. For the same reason the photon does not couple to itself
+(§12.5).</li>
+<li><strong>Charged units</strong> enter at w = −2/3, each weighted by
+the square of its one-axis label, (Y/2)².</li>
+<li><strong>The four J = 0 states</strong> enter at w = −1/3, as a pair
+of weight ½. Each has (Y/2)² = 1/4.</li>
+</ul>
+<p>The routes differ only in how they obtain the per-generation sum
+Σ(Y/2)².</p>
+<h4 id="route-a--ccrs-own-terms">Route A — CCR's own terms</h4>
+<p>Charge is a two-axis label plus a one-axis weight (Ch. 16):</p>
+<p><span class="math display">\[
+Q = T_3 + \frac{Y}{2} \quad\Rightarrow\quad \left(\frac{Y}{2}\right)^2 =
+Q^2 - 2\,T_3\,\frac{Y}{2} - T_3^2
+\]</span></p>
+<p>Sum each term over the states of one generation. Every state counts
+as a unit and as its inverse, and every colour counts once.</p>
+<ol type="1">
+<li><strong>Σ Q².</strong> This is the electromagnetic charge sum
+already counted in eq. 12.9: Σ N_c Q² = 8/3 per generation. The units
+and their inverses split the charge into two chiral halves, so the sum
+over states is 2 · 8/3 = 16/3.</li>
+<li><strong>Cross term.</strong> T₃ comes in ± pairs inside each
+two-axis doublet, and both members of a pair carry the same Y/2. States
+outside a doublet have T₃ = 0. So Σ T₃ (Y/2) = 0 per generation.</li>
+<li><strong>Σ T₃².</strong> This is the two-axis count. Each generation
+has 4 doublets (3 colours of quark plus 1 lepton). Each doublet has 2
+states with T₃² = 1/4. So Σ T₃² = 4 · 2 · 1/4 = 2.</li>
+</ol>
+<p>That gives:</p>
+<p><span class="math display">\[
+\sum\left(\frac{Y}{2}\right)^2 = \frac{16}{3} - 0 - 2 = \frac{10}{3}
+\]</span></p>
+<p>So the one-axis charge sum is not a new input. It is the
+electromagnetic count (8/3) minus the two-axis count (2), as the
+identity Q = T₃ + Y/2 requires. A state with Q = T₃ = 0 (a neutral unit
+outside any doublet) has Y = 0 and adds nothing, so including or
+omitting it leaves the result unchanged.</p>
+<h4 id="route-b--standard-charge-sum">Route B — standard charge sum</h4>
+<p>The same number comes directly from the hypercharge assignments of
+the effective theory, summed over Weyl states:</p>
+<p><span class="math display">\[
+\sum \left(\frac{Y}{2}\right)^2 = \underbrace{6\cdot\tfrac{1}{36}}_{Q_L}
++ \underbrace{3\cdot\tfrac{4}{9}}_{u_R} +
+\underbrace{3\cdot\tfrac{1}{9}}_{d_R} +
+\underbrace{2\cdot\tfrac{1}{4}}_{L} + \underbrace{1}_{e_R} =
+\frac{10}{3}
+\]</span></p>
+<h4 id="assembling-the-coefficient">Assembling the coefficient</h4>
+<p>Both routes give 10/3 per generation. With three generations and the
+four J = 0 states:</p>
+<p><span class="math display">\[
+a_Y =
+-\Big[\,\underbrace{3\cdot\frac{2}{3}\cdot\frac{10}{3}}_{\text{charged
+units}} \;+\;
+\underbrace{4\cdot\frac{1}{2}\cdot\frac{1}{3}\cdot\frac{1}{4}}_{J=0\
+\text{states}}\Big] \;+\; \underbrace{0}_{\text{links}} \;=\;
+-\Big[\frac{20}{3} + \frac{1}{6}\Big] = -\frac{41}{6}
+\]</span></p>
+<p>Compare the two-axis coefficient 19/6 = 22/3 − 4 − 1/6. Its fermion
+term (−4) and J = 0 term (−1/6) come from the same carriers at the same
+weights. The one-axis mode lacks the 22/3 link term, so it screens where
+the two-axis mode anti-screens.</p>
+<p><strong>One-axis, weighted.</strong> Because α₁⁻¹ = α_Y⁻¹ / k:</p>
+<p><span class="math display">\[
+a_1 = \frac{a_Y}{k}: \qquad a_1^{\text{CCR}} = -\frac{41}{8}, \qquad
+a_1^{\text{SU(5)}} = -\frac{41}{10}
+\]</span></p>
+<p><strong>What is taken from the effective theory:</strong> the loop
+measure 1/(2π), the normalization in which αₛ is quoted, and the
+two-loop terms (§5).</p>
+<hr />
+<h2 id="3-measured-inputs-at-m_z">3. Measured inputs at M_Z</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>α⁻¹(M_Z), MS-bar</td>
+<td>127.951</td>
+</tr>
+<tr class="even">
+<td>sin²θ_W(M_Z), MS-bar</td>
+<td>0.23122</td>
+</tr>
+<tr class="odd">
+<td>αₛ(M_Z)</td>
+<td>0.1180 ± 0.0009</td>
+</tr>
+<tr class="even">
+<td>m_t</td>
+<td>172.69 GeV</td>
+</tr>
+</tbody>
+</table>
+<p>The electroweak inputs convert to mode strengths through e = g sin
+θ_W = g′ cos θ_W (eq. 12.6):</p>
+<p><span class="math display">\[
+\alpha_Y^{-1} = \alpha^{-1}\cos^2\theta_W = 98.366, \qquad
+\alpha_2^{-1} = \alpha^{-1}\sin^2\theta_W = 29.585, \qquad
+\alpha_3^{-1} = 8.475
+\]</span></p>
+<p><span class="math display">\[
+\alpha_1^{-1}(M_Z) = \frac{\alpha_Y^{-1}}{k}: \qquad 73.775\ \
+(\text{CCR}), \qquad 59.020\ \ (\text{SU(5)})
+\]</span></p>
+<hr />
+<h2 id="4-meeting-point-one-loop-closed-form">4. Meeting point, one loop
+(closed form)</h2>
+<p>Set α₁⁻¹ = α₂⁻¹ and solve for the log-distance u = ln(E*/M_Z)/2π:</p>
+<p><span class="math display">\[
+u = \frac{\alpha_1^{-1}(M_Z) - \alpha_2^{-1}(M_Z)}{a_2 - a_1}, \qquad
+E^* = M_Z\,e^{2\pi u}, \qquad
+\alpha_*^{-1} = \alpha_2^{-1}(M_Z) + a_2\,u
+\]</span></p>
+<p>Requiring α₃ to pass through the same point gives a prediction of αₛ
+with E* eliminated:</p>
+<p><span class="math display">\[
+\alpha_3^{-1}(M_Z) = \alpha_2^{-1}(M_Z) + (a_2 -
+a_3)\,\frac{\alpha_1^{-1}(M_Z) - \alpha_2^{-1}(M_Z)}{a_2 - a_1}
+\]</span></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>a₂ − a₁</th>
+<th>E*</th>
+<th>α*⁻¹</th>
+<th>αₛ(M_Z), one loop</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CCR, k = 4/3</td>
+<td>199/24</td>
+<td>3.2 × 10¹⁶ GeV</td>
+<td>46.5</td>
+<td>0.110</td>
+</tr>
+<tr class="even">
+<td>SU(5), k = 5/3</td>
+<td>109/15</td>
+<td>1.0 × 10¹³ GeV</td>
+<td>42.4</td>
+<td>0.071</td>
+</tr>
+</tbody>
+</table>
+<p>At one loop, CCR comes within 0.008 of the measured αₛ. The SU(5)
+normalization misses by 0.047. The two-loop terms close most of CCR's
+remaining distance.</p>
+<hr />
+<h2 id="5-meeting-point-two-loops">5. Meeting point, two loops</h2>
+<p>The two-loop system is taken from the effective theory, as stated in
+§12.5. In GUT-normalized g₁ (the physical g_Y running does not depend on
+k):</p>
+<p><span class="math display">\[
+\frac{dg_i}{d\ln E} = \frac{g_i^3}{16\pi^2}\left[b_i +
+\frac{1}{16\pi^2}\Big(\sum_j B_{ij}\,g_j^2 - c_i\,y_t^2\Big)\right]
+\]</span></p>
+<p><span class="math display">\[
+b = \left(\tfrac{41}{10},\,-\tfrac{19}{6},\,-7\right), \quad
+B = \begin{pmatrix} 199/50 &amp; 27/10 &amp; 44/5 \\ 9/10 &amp; 35/6
+&amp; 12 \\ 11/10 &amp; 9/2 &amp; -26 \end{pmatrix}, \quad
+c = \left(\tfrac{17}{10},\,\tfrac{3}{2},\,2\right)
+\]</span></p>
+<p>Here b_i = −a_i in GUT normalization. Below m_t the strong mode runs
+with five flavours (b₃ = −23/3). The top Yukawa runs at one loop from
+y_t(m_t) = 0.936. The weight k is applied only when α₁⁻¹ is read
+off.</p>
+<p><strong>Results:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>α₁ = α₂ at</th>
+<th>α⁻¹ there</th>
+<th>α₃⁻¹ − α₂⁻¹ there</th>
+<th>αₛ(M_Z) from a three-way meeting</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>CCR, k = 4/3</strong></td>
+<td><strong>3.2 × 10¹⁶ GeV</strong></td>
+<td><strong>46.2</strong></td>
+<td>+0.15</td>
+<td><strong>0.120</strong></td>
+</tr>
+<tr class="even">
+<td>SU(5), k = 5/3</td>
+<td>1.1 × 10¹³ GeV</td>
+<td>42.2</td>
+<td>−4.8</td>
+<td>no meeting</td>
+</tr>
+</tbody>
+</table>
+<p>Against the measured 0.1180 ± 0.0009, the CCR value is 0.002 high,
+about two standard deviations. Terms beyond two loops are not
+included.</p>
+<p><strong>Inverse reading.</strong> Fix αₛ at its measured value and
+ask what weight makes all three meet:</p>
+<p><span class="math display">\[
+k_{\text{needed}} = 1.342 \pm 0.004 \qquad\text{vs.}\qquad 2\gamma =
+1.3333\ \ (0.6\%)
+\]</span></p>
+<hr />
+<h2 id="6-angle-at-the-meeting">6. Angle at the meeting</h2>
+<p>With g₁ = g₂ at E* and g₁² = k g′²:</p>
+<p><span class="math display">\[
+\sin^2\theta_W(E^*) = \frac{g&#39;^2}{g^2 + g&#39;^2} = \frac{1}{1 + k}
+= \frac{1}{1 + 2\gamma} = \frac{3}{7} \qquad (\text{SU(5)}: 3/8)
+\]</span></p>
+<p>Running from low energy upward, the MS-bar angle falls from about
+0.239 toward 2/9 near M_Z, then rises to 3/7 at the meeting.</p>
+<hr />
+<h2 id="7-what-is-counted-and-what-is-input">7. What is counted and what
+is input</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Counted (CCR)</th>
+<th>Measured input</th>
+<th>Taken from the effective theory</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Three modes (3 + 2 + 1)</td>
+<td>α, sin²θ_W, αₛ at M_Z</td>
+<td>Loop measure 1/(2π)</td>
+</tr>
+<tr class="even">
+<td>γ = 2/3, so k = 2γ = 4/3</td>
+<td>m_t, y_t</td>
+<td>αₛ quoting normalization</td>
+</tr>
+<tr class="odd">
+<td>Carrier weight w (11/3, −2/3, −1/3)</td>
+<td></td>
+<td>Two-loop B_ij and Yukawa terms</td>
+</tr>
+<tr class="even">
+<td>a₃ = 11 − 2n_f/3, a₂ = 19/6, a_Y = −41/6</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Σ(Y/2)² = 2·(8/3) − 2 = 10/3, from Q = T₃ + Y/2</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The meeting adds no states. No heavy bosons appear, so there are no
+heavy thresholds to tune and no proton decay carried by the meeting.</p>
+<hr />
+<h2 id="8-falsifiers-3411">8. Falsifiers (§34.11)</h2>
+<ul>
+<li>A measured αₛ(M_Z) that settles away from 0.120 by more than the
+precision of the running.</li>
+<li>Proton decay at a rate set by heavy bosons at the meeting
+scale.</li>
+</ul>
+</body>
+</html>
