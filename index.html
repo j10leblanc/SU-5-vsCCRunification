@@ -183,9 +183,11 @@ alt="SM vs CCR coupling running" /></p>
 The only difference is the weight given to the hypercharge (one-axis)
 strength: <strong>5/3</strong> from the SU(5) embedding (left),
 <strong>2γ = 4/3</strong> from CCR (right). With 4/3, the three
-strengths meet at one point with no new particles. Reproduce the figure
-and every number below with <code>python3 ccr_unification.py</code>.</p>
-<p>Section references are to <em>CCR Thesis Draft 039</em>.</p>
+strengths meet at one point with no new particles. The predicted αₛ(M_Z)
+= 0.1193 ± 0.0007 lies about 1σ from the measured 0.1180 ± 0.0009.
+<code>python3 ccr_unification.py</code> redraws the figure and
+reproduces the result at two loops (0.1191 ± 0.0007).</p>
+<p>Section references are to <em>CCR Thesis Draft 040</em>.</p>
 <hr />
 <h2 id="0-terms">0. Terms</h2>
 <table>
@@ -404,37 +406,15 @@ a_1 = \frac{a_Y}{k}: \qquad a_1^{\text{CCR}} = -\frac{41}{8}, \qquad
 a_1^{\text{SU(5)}} = -\frac{41}{10}
 \]</span></p>
 <p><strong>What is taken from the effective theory:</strong> the loop
-measure 1/(2π), the normalization in which αₛ is quoted, and the
-two-loop terms (§5).</p>
+measure 1/(2π), the normalization in which αₛ is quoted, the matching of
+couplings to measured masses, and the higher-loop terms (§4).</p>
 <hr />
-<h2 id="3-measured-inputs-at-m_z">3. Measured inputs at M_Z</h2>
-<table>
-<thead>
-<tr class="header">
-<th>Quantity</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>α⁻¹(M_Z), MS-bar</td>
-<td>127.951</td>
-</tr>
-<tr class="even">
-<td>sin²θ_W(M_Z), MS-bar</td>
-<td>0.23122</td>
-</tr>
-<tr class="odd">
-<td>αₛ(M_Z)</td>
-<td>0.1180 ± 0.0009</td>
-</tr>
-<tr class="even">
-<td>m_t</td>
-<td>172.69 GeV</td>
-</tr>
-</tbody>
-</table>
-<p>The electroweak inputs convert to mode strengths through e = g sin
+<h2 id="3-one-loop-from-m_z-closed-form-for-orientation">3. One loop
+from M_Z (closed form, for orientation)</h2>
+<p>This section shows the structure in closed form. The precision result
+is §4.</p>
+<p><strong>Inputs at M_Z (MS-bar):</strong> α⁻¹ = 127.951, sin²θ_W =
+0.23122, αₛ = 0.1180. They convert to mode strengths through e = g sin
 θ_W = g′ cos θ_W (eq. 12.6):</p>
 <p><span class="math display">\[
 \alpha_Y^{-1} = \alpha^{-1}\cos^2\theta_W = 98.366, \qquad
@@ -445,9 +425,6 @@ two-loop terms (§5).</p>
 \alpha_1^{-1}(M_Z) = \frac{\alpha_Y^{-1}}{k}: \qquad 73.775\ \
 (\text{CCR}), \qquad 59.020\ \ (\text{SU(5)})
 \]</span></p>
-<hr />
-<h2 id="4-meeting-point-one-loop-closed-form">4. Meeting point, one loop
-(closed form)</h2>
 <p>Set α₁⁻¹ = α₂⁻¹ and solve for the log-distance u = ln(E*/M_Z)/2π:</p>
 <p><span class="math display">\[
 u = \frac{\alpha_1^{-1}(M_Z) - \alpha_2^{-1}(M_Z)}{a_2 - a_1}, \qquad
@@ -487,17 +464,62 @@ a_3)\,\frac{\alpha_1^{-1}(M_Z) - \alpha_2^{-1}(M_Z)}{a_2 - a_1}
 </tr>
 </tbody>
 </table>
-<p>At one loop, CCR comes within 0.008 of the measured αₛ. The SU(5)
-normalization misses by 0.047. The two-loop terms close most of CCR's
-remaining distance.</p>
+<p>At one loop, CCR comes within 0.008 of the measured αₛ, and the SU(5)
+normalization misses by 0.047. The higher-loop terms and the matching at
+m_t (§4) close most of CCR's remaining distance.</p>
 <hr />
-<h2 id="5-meeting-point-two-loops">5. Meeting point, two loops</h2>
-<p>The two-loop system is taken from the effective theory, as stated in
-§12.5. In GUT-normalized g₁ (the physical g_Y running does not depend on
-k):</p>
+<h2 id="4-precision-meeting-point">4. Precision meeting point</h2>
+<h3 id="41-method-125">4.1 Method (§12.5)</h3>
+<ol type="1">
+<li><strong>Match at the top mass.</strong> The MS-bar couplings at μ =
+m_t are matched to the measured masses at two loops (Buttazzo et al.,
+JHEP 12 (2013) 089, arXiv:1307.3536). With M_t and M_W in GeV:</li>
+</ol>
+<p><span class="math display">\[
+\begin{aligned}
+g_Y(m_t) &amp;= 0.35830 + 0.00011\,(M_t - 173.34) - 0.00020\,\frac{M_W -
+80.384}{0.014}\\
+g_2(m_t) &amp;= 0.64779 + 0.00004\,(M_t - 173.34) + 0.00011\,\frac{M_W -
+80.384}{0.014}\\
+g_3(m_t) &amp;= 1.1666 + 0.00314\,\frac{\alpha_s(M_Z) - 0.1184}{0.0007}
+- 0.00046\,(M_t - 173.34)\\
+y_t(m_t) &amp;= 0.93690 + 0.00556\,(M_t - 173.34) -
+0.00042\,\frac{\alpha_s(M_Z) - 0.1184}{0.0007}
+\end{aligned}
+\]</span></p>
+<ol start="2" type="1">
+<li><strong>Current inputs:</strong></li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M_t</td>
+<td>172.57 GeV</td>
+</tr>
+<tr class="even">
+<td>M_W</td>
+<td>80.3692 ± 0.0133 GeV</td>
+</tr>
+<tr class="odd">
+<td>αₛ(M_Z), measured</td>
+<td>0.1180 ± 0.0009</td>
+</tr>
+</tbody>
+</table>
+<ol start="3" type="1">
+<li><strong>Run upward with six flavours.</strong> In GUT-normalized g₁
+(the physical g_Y running does not depend on k):</li>
+</ol>
 <p><span class="math display">\[
 \frac{dg_i}{d\ln E} = \frac{g_i^3}{16\pi^2}\left[b_i +
-\frac{1}{16\pi^2}\Big(\sum_j B_{ij}\,g_j^2 - c_i\,y_t^2\Big)\right]
+\frac{1}{16\pi^2}\Big(\sum_j B_{ij}\,g_j^2 - c_i\,y_t^2\Big)\right] +
+\mathcal{O}(\text{3 loops})
 \]</span></p>
 <p><span class="math display">\[
 b = \left(\tfrac{41}{10},\,-\tfrac{19}{6},\,-7\right), \quad
@@ -505,11 +527,16 @@ B = \begin{pmatrix} 199/50 &amp; 27/10 &amp; 44/5 \\ 9/10 &amp; 35/6
 &amp; 12 \\ 11/10 &amp; 9/2 &amp; -26 \end{pmatrix}, \quad
 c = \left(\tfrac{17}{10},\,\tfrac{3}{2},\,2\right)
 \]</span></p>
-<p>Here b_i = −a_i in GUT normalization. Below m_t the strong mode runs
-with five flavours (b₃ = −23/3). The top Yukawa runs at one loop from
-y_t(m_t) = 0.936. The weight k is applied only when α₁⁻¹ is read
-off.</p>
-<p><strong>Results:</strong></p>
+<p>Here b_i = −a_i in GUT normalization. The weight k is applied only
+when α₁⁻¹ is read off.</p>
+<ol start="4" type="1">
+<li><p><strong>Predict αₛ.</strong> Find the αₛ(M_Z) whose g₃(m_t) puts
+α₃ through the α₁ = α₂ point. The matching formula for g₃ carries the
+five-flavour running from M_Z to m_t.</p></li>
+<li><p><strong>Uncertainty.</strong> Vary M_W by ±1σ. M_W sets the
+one-axis strength at m_t, and it dominates the uncertainty.</p></li>
+</ol>
+<h3 id="42-results">4.2 Results</h3>
 <table>
 <thead>
 <tr class="header">
@@ -522,32 +549,46 @@ off.</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>CCR, k = 4/3</strong></td>
-<td><strong>3.2 × 10¹⁶ GeV</strong></td>
-<td><strong>46.2</strong></td>
-<td>+0.15</td>
-<td><strong>0.120</strong></td>
+<td><strong>CCR, k = 4/3 — thesis (three loops)</strong></td>
+<td><strong>3.4 × 10¹⁶ GeV</strong></td>
+<td><strong>46.3</strong></td>
+<td>0</td>
+<td><strong>0.1193 ± 0.0007</strong></td>
 </tr>
 <tr class="even">
+<td>CCR, k = 4/3 — <code>ccr_unification.py</code> (two loops)</td>
+<td>3.4 × 10¹⁶ GeV</td>
+<td>46.3</td>
+<td>+0.07</td>
+<td>0.1191 ± 0.0007</td>
+</tr>
+<tr class="odd">
 <td>SU(5), k = 5/3</td>
 <td>1.1 × 10¹³ GeV</td>
-<td>42.2</td>
-<td>−4.8</td>
+<td>42.3</td>
+<td>−4.9</td>
 <td>no meeting</td>
 </tr>
 </tbody>
 </table>
-<p>Against the measured 0.1180 ± 0.0009, the CCR value is 0.002 high,
-about two standard deviations. Terms beyond two loops are not
-included.</p>
+<p><strong>Comparison with measurement:</strong></p>
+<p><span class="math display">\[
+\frac{0.1193 - 0.1180}{\sqrt{0.0007^2 + 0.0009^2}} = 1.1\,\sigma \qquad
+(\text{two loops: } 0.9\,\sigma)
+\]</span></p>
+<p>The prediction and the measurement differ by about one combined
+standard deviation. The three-loop gauge terms shift αₛ(M_Z) by about
++0.0002. That is why the script, which runs at two loops, lands 0.0002
+below the thesis.</p>
 <p><strong>Inverse reading.</strong> Fix αₛ at its measured value and
 ask what weight makes all three meet:</p>
 <p><span class="math display">\[
-k_{\text{needed}} = 1.342 \pm 0.004 \qquad\text{vs.}\qquad 2\gamma =
-1.3333\ \ (0.6\%)
+k_{\text{needed}} = 1.339 \pm 0.004\ \ (\text{thesis}), \qquad 1.338 \pm
+0.005\ \ (\text{two loops}) \qquad\text{vs.}\qquad 2\gamma = 1.3333\ \
+(0.4\%)
 \]</span></p>
 <hr />
-<h2 id="6-angle-at-the-meeting">6. Angle at the meeting</h2>
+<h2 id="5-angle-at-the-meeting">5. Angle at the meeting</h2>
 <p>With g₁ = g₂ at E* and g₁² = k g′²:</p>
 <p><span class="math display">\[
 \sin^2\theta_W(E^*) = \frac{g&#39;^2}{g^2 + g&#39;^2} = \frac{1}{1 + k}
@@ -556,7 +597,7 @@ k_{\text{needed}} = 1.342 \pm 0.004 \qquad\text{vs.}\qquad 2\gamma =
 <p>Running from low energy upward, the MS-bar angle falls from about
 0.239 toward 2/9 near M_Z, then rises to 3/7 at the meeting.</p>
 <hr />
-<h2 id="7-what-is-counted-and-what-is-input">7. What is counted and what
+<h2 id="6-what-is-counted-and-what-is-input">6. What is counted and what
 is input</h2>
 <table>
 <thead>
@@ -569,23 +610,23 @@ is input</h2>
 <tbody>
 <tr class="odd">
 <td>Three modes (3 + 2 + 1)</td>
-<td>α, sin²θ_W, αₛ at M_Z</td>
+<td>M_t, M_W, M_h</td>
 <td>Loop measure 1/(2π)</td>
 </tr>
 <tr class="even">
 <td>γ = 2/3, so k = 2γ = 4/3</td>
-<td>m_t, y_t</td>
+<td>αₛ(M_Z) (for comparison; predicted from the meeting)</td>
 <td>αₛ quoting normalization</td>
 </tr>
 <tr class="odd">
 <td>Carrier weight w (11/3, −2/3, −1/3)</td>
 <td></td>
-<td>Two-loop B_ij and Yukawa terms</td>
+<td>Two-loop matching at m_t</td>
 </tr>
 <tr class="even">
 <td>a₃ = 11 − 2n_f/3, a₂ = 19/6, a_Y = −41/6</td>
 <td></td>
-<td></td>
+<td>Higher-loop B_ij, Yukawa, and three-loop terms</td>
 </tr>
 <tr class="odd">
 <td>Σ(Y/2)² = 2·(8/3) − 2 = 10/3, from Q = T₃ + Y/2</td>
@@ -597,12 +638,19 @@ is input</h2>
 <p>The meeting adds no states. No heavy bosons appear, so there are no
 heavy thresholds to tune and no proton decay carried by the meeting.</p>
 <hr />
-<h2 id="8-falsifiers-3411">8. Falsifiers (§34.11)</h2>
+<h2 id="7-falsifiers-3411">7. Falsifiers (§34.11)</h2>
 <ul>
-<li>A measured αₛ(M_Z) that settles away from 0.120 by more than the
+<li>A measured αₛ(M_Z) that settles away from 0.1193 by more than the
 precision of the running.</li>
 <li>Proton decay at a rate set by heavy bosons at the meeting
 scale.</li>
 </ul>
+<hr />
+<h2 id="reproduce">Reproduce</h2>
+<pre><code>pip install -r requirements.txt
+python3 ccr_unification.py</code></pre>
+<p>This prints the meeting scales, αₛ(M_Z) with its M_W uncertainty, the
+tension in σ, and the weight needed. It also redraws
+<code>ccr_vs_sm_unification.png</code> and <code>.svg</code>.</p>
 </body>
 </html>
